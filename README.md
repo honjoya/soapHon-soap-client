@@ -8,9 +8,6 @@
   <strong>Deskotp SOAP Client multiplataforma com interface desktop moderna.</strong>
 </p>
 
-<p align="center">
-  <img src="resources/previewok.png" alt="soapHon preview" width="800"/>
-</p>
 
 <p align="center">
   <a href="#portugues">Portugues</a> | <a href="#english">English</a>
